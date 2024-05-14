@@ -4,8 +4,9 @@ Follow the [BumbleBench Wiki](https://github.com/adoptium/bumblebench/wiki/Bumbl
 
 ## JITServer Benchmarking
 
-To benchmark the **JITServer**, pass the arguments for which benchmarks are to be run with their corresponding invocation counts.
-Example:
+To benchmark the **JITServer**, create a file named JITServerArgs.txt in the same directory as the jar, and populate it with the classes and the number of times you want to invoke each class.
+
+Example population of the txt file:
 ```
-java -jar BumbleBench.jar JITserver TrigBench 5 TardyBench 3
+BumbleBench.classesToInvoc=TrigBench 1 TardyBench 3
 ```
