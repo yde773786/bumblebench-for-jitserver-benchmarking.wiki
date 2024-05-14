@@ -1,6 +1,6 @@
 # BumbleBench for JITServer Benchmarking
 
-Follow the [BumbleBench Wiki](https://github.com/adoptium/bumblebench/wiki/BumbleBench-and-HumbleBench#quick-start) to familiarize the functionality of the **BumbleBench** microbenchmarking tool.
+Follow the [BumbleBench Wiki](https://github.com/adoptium/bumblebench/wiki/BumbleBench-and-HumbleBench#quick-start) to get familiarized with the functionality of the **BumbleBench** microbenchmarking tool.
 
 ## JITServer Benchmarking
 
