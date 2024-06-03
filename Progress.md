@@ -55,3 +55,12 @@ configurations:
 [run1.txt](https://github.com/yde773786/bumblebench-for-jitserver-benchmarking/files/15421934/filea.txt)
 [run2.txt](https://github.com/yde773786/bumblebench-for-jitserver-benchmarking/files/15421935/fileb.txt)
 
+## Jun 3
+
+- Created wrapper to run benchmarks
+- Use environment variables to switch between different implementations of the server queue
+- Getting initial data on efficiency of queues
+- Recording and saving server logs as well
+
+
+- Note: RSA bench does not currently work with multiple instances because of static variables
